@@ -1,20 +1,20 @@
 {
-  "name": "mo_future",
-  "package": "mo-future",
-  "version": "1.0.0",
-  "title": "مكتبة mo_future — مكتبة mo_future للغة APL للغة APL",
-  "description": "مكتبة mo_future للغة APL. كلمات عربية للغة APL تلف حزمة mo_future.",
-  "entry": "mo_future_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mo-future"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mo_future"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mo_future"
+ "name": "mo_future",
+ "package": "mo-future",
+ "version": "1.0.0",
+ "title": "مكتبة mo_future للغة APL",
+ "description": "مكتبة mo_future للغة APL. كلمات عربية للغة APL تلف حزمة mo_future.",
+ "entry": "mo_future_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mo-future"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mo_future"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mo_future"
 }
